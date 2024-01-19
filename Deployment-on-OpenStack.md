@@ -43,7 +43,16 @@ ssh -J <cern-username>@lxtunnel.cern.ch root@<your-instance-name>
 Copy the package list from [here](https://github.com/cms-DQM/dqmgui_prod_deployment/blob/main/os_packages.txt)
 
 ```bash
-sudo yum install <package list>
+sudo yum install -y <package list>
+sudo yum remove -y python36  # Just to make sure.
 ```
 
-## 7. TODO
+## 7. Create the necessary directories, users and permissions
+
+```bash
+adduser dqm
+sudo mkdir -p /data/srv
+sudo chown -R dqm /data/srv
+sudo su dqm
+```
+## TODO 
