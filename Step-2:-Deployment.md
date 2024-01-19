@@ -1,1 +1,1 @@
-TODO
+Once you have [acquired an installation package](./Step-1:-Acquiring-an-installation-package), you have to now build it on the target machine.
