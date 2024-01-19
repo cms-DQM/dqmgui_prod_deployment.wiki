@@ -3,7 +3,7 @@
 * [Home](./Home)
 * [Introduction](./Introduction)
 * [Requirements](./Requirements)
-* [Acquiring an installation package](Acquiring-an-installation-package)
+* [Acquiring an installation package](Step-1:-Acquiring-an-installation-package)
   * [Creating an installation package](./Creating-an-installation-package)
   * [Downloading a pre-made installation package](./Downloading-a-pre‐made-installation-package)
 * [Deployment](./Deployment)
