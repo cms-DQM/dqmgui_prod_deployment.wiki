@@ -4,4 +4,4 @@
 * [Introduction](./Introduction)
 * [Deployment](./Deployment)
   * [Point5](./Deployment-at-Point-5)
-  * [OpenStack](./Deployment#openstack)
+  * [OpenStack](./Deployment-on-OpenStack)
