@@ -1,8 +1,13 @@
 TODO
 
-## 1. Enable your Cloud services subscription. 
+## 1. Enable your Cloud Infrastructure subscription. 
+
+Click [here](https://resources.web.cern.ch/resources/Manage/ListServices.aspx) and enable the `Cloud Infrastructure` service:
+![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/be7a68ca-fda7-4ba5-b33d-692cc11bdac7)
 
 ## 2. Create an SSH key-pair and upload it to OpenStack
+
+TODO
 
 ## 3. Create an OpenStack Virtual Machine
 
