@@ -14,4 +14,30 @@ TODO
 
 ![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/bc3aa2ad-efa4-4e69-90c4-e52265b9d27d)
 
+Create the instance:
 ![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/73f2f2f2-5280-4a56-aaa1-140b4056eec3)
+
+## 4. Wait for it to be accessible 
+
+## 5. Connect via `ssh` into the machine.
+
+```bash
+ssh root@<your-instance-name>
+```
+> **Note:** You will need to either be inside CERN network, or to tunnel through `lxtunnel.cern.ch` 
+
+From outside CERN:
+
+```bash
+ssh -J <cern-username>@lxtunnel.cern.ch root@<your-instance-name>
+```
+
+## 6. Install the required packages.
+
+Copy the package list from [here](https://github.com/cms-DQM/dqmgui_prod_deployment/blob/main/os_packages.txt)
+
+```bash
+sudo yum install <package list>
+```
+
+## 7. TODO
