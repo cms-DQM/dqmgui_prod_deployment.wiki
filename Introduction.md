@@ -5,6 +5,9 @@ The new machine constraints were:
 - Python 3.8.
 - No access to PyPI or GitHub.
 
-Based on them, this installation script was created.
+Based on them, this set of installation scripts was created, which:
+
+1. Downloads all required files for an offline installation and
+2. Installs the DQMGUI in the target machine, completely offline, i.e. no internet connection should be required during installation.
 
 As of writing (2024/01), this script is still in a testing phase. 
