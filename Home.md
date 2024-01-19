@@ -1,0 +1,1 @@
+Welcome to the [Legacy] DQMGUI deployment wiki, where you can find resources on how to deploy the DQMGUI on your own.
