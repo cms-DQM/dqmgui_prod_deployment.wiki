@@ -1,4 +1,4 @@
-As of writing, this deployment script has been tested using the following minimum requirements:
+As of writing (2024/01), this deployment script has been tested using the following minimum requirements:
 
 - A computer running RHEL8 (Red Hat Enterprise Linux 8)
 - Python 3.8 
