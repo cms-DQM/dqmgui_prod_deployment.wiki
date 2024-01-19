@@ -1,1 +1,1 @@
-TODO
+> **Note:** This page describes how to create your custom installation package. The recommended way is to [download a pre-made installation package](./Downloading-a-pre‐made-installation-package)
