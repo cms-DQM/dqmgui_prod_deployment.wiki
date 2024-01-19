@@ -1,3 +1,42 @@
 > **Note:** This page describes how to create your custom installation package. The recommended way is to [download a pre-made installation package](./Downloading-a-pre‐made-installation-package)
 
-> **Note:** The machine you use to create an installation package must have the same Python version with the machine that DQMGUI will be deployed on.
+> **Note:** The machine you use to create an installation package must have the same Python version with the machine that DQMGUI will be deployed on. 
+
+## 0. Extra requirements
+
+- Any package that provides `curl-config` must be installed on the system you will run this procedure on (e.g. `libcurl4-gnutls-dev`).
+- Network access to PyPI and GitHub.
+- Python 3 installed (the same version with the target machine where the GUI will be installed in).
+ 
+## 1. Clone/Download the deployment source code 
+
+```bash
+git clone https://github.com/cms-DQM/dqmgui_prod_deployment
+```
+
+Or, you could just download it [directly from git](https://codeload.github.com/cms-DQM/dqmgui_prod_deployment/zip/refs/heads/main). 
+
+## 2. Modify the package or Python versions
+
+Edit the `config.sh` file that you will find in the cloned repository. 
+
+Modify whatever versions fit your needs.
+
+Specifically for the **Python version**, make sure:
+- That it's a version that is already installed on your current machine, where you will be creating the installation package,
+- That it's the same version with the Python installed in the target machine and
+- It's configured in the form `X.Y` (e.g. `3.8`) in `config.sh`.
+
+## 3. Run the download script
+
+```bash
+bash download_dependencies.sh
+```
+
+## 4. Build the package
+
+```bash
+bash build_installation_package.sh
+```
+
+This will create `dqmgui_installation_package.tar.gz` in the `/tmp/dqmgui` directory.
