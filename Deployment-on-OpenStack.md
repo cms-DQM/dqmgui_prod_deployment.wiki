@@ -1,1 +1,17 @@
 TODO
+
+## 1. Enable your Cloud services subscription. 
+
+## 2. Create an SSH key-pair and upload it to OpenStack
+
+## 3. Create an OpenStack Virtual Machine
+
+![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/5a0c93ed-7923-437a-b195-303b1737a641)
+
+![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/728be1b5-64c4-4efc-b596-f8e951f1e809)
+
+![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/a8e7de49-d6da-470c-afd9-9410ac48d170)
+
+![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/bc3aa2ad-efa4-4e69-90c4-e52265b9d27d)
+
+![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/73f2f2f2-5280-4a56-aaa1-140b4056eec3)
