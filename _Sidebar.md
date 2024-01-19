@@ -3,5 +3,5 @@
 * [Home](./Home)
 * [Introduction](./Introduction)
 * [Deployment](./Deployment)
-  * [Point5](./Deployment#point-5)
+  * [Point5](./Deployment-at-Point-5)
   * [OpenStack](./Deployment#openstack)
