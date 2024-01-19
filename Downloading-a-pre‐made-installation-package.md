@@ -3,3 +3,5 @@ A selection of pre-made installation packages, curated by the CMS DQM-DC team, c
 The releases defer in the versions of the packages that they include (e.g. ROOT version). 
 
 Each of the releases contains an installation package under `Assets` (look for the `.tar.gz` file). Select the release that you prefer, and download it to a machine which can access GitHub (e.g. your personal machine you're reading this page from!).
+
+Then, move on to [Step 2](./Step-2:-Deployment).
