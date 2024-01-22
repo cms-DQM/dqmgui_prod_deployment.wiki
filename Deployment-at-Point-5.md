@@ -4,10 +4,10 @@ From a computer outside P5, download an installation package from the [`Releases
 
 Each of the releases contains an installation package under `Assets` (look for the `deployment...tar.gz` file). Select the release that you prefer, and download it to a machine which can access GitHub (e.g. your personal machine you're reading this page from!).
 
-You can also download the release with `curl`, e.g. for [this release](https://github.com/cms-DQM/dqmgui_prod_deployment/releases/tag/python_3.8.18_deployment_debug_dqmgui_python3_backup_root_v6-28-10):
+You can also download the release with `curl`, e.g. for [this release](https://github.com/cms-DQM/dqmgui_prod_deployment/releases/tag/python_3.8_deployment_debug_dqmgui_python3_backup_root_v6-28-10):
 
 ```bash
-curl -L https://github.com/cms-DQM/dqmgui_prod_deployment/releases/download/python_3.8.18_deployment_debug_dqmgui_python3_backup_root_v6-28-10/dqmgui_python_3.8.18_deployment_debug_dqmgui_python3_backup_root_v6-28-10.tar.gz --output /tmp/dqmgui_installation_package.tar.gz
+curl -L https://github.com/cms-DQM/dqmgui_prod_deployment/releases/download/python_3.8_deployment_debug_dqmgui_python3_backup_root_v6-28-10/dqmgui_python_3.8.18_deployment_debug_dqmgui_python3_backup_root_v6-28-10.tar.gz --output /tmp/dqmgui_installation_package.tar.gz
 ```
 
 # 2. Transfer the installation package to the P5 machine
