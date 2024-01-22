@@ -8,6 +8,5 @@
   * [Point5](./Deployment-at-Point-5)
   * [OpenStack](./Deployment-on-OpenStack)
 * Advanced
-  * [Downloading a pre-made installation package](./Downloading-a-pre‐made-installation-package)
-  * [Creating an installation package](./Creating-an-installation-package)
+  * [Acquiring an installation package](./Acquiring-an-installation-package)
 * [FAQ](./FAQ)
