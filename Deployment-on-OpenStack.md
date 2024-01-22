@@ -25,7 +25,9 @@ TODO
 Create the instance:
 ![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/73f2f2f2-5280-4a56-aaa1-140b4056eec3)
 
-# 4. Wait for it to be accessible 
+# 4. Wait for the machine to be accessible
+
+It takes some time for the machine to start up and be accessible through `ssh`.
 
 # 5. Connect via `ssh` into the machine.
 
