@@ -21,3 +21,22 @@ scp -J <point 5 username>@cmsusr.cern.ch /tmp/dqmgui_installation_package.tar.gz
 ```
 
 # 3. Connect to the P5 machine and extract the package
+
+From within the machine where you transferred the installation package to, run:
+
+```bash
+sudo su <your pro user>
+cd ~
+mkdir -p dqmgui_deployment
+tar -xf /tmp/dqmgui_installation_package.tar.gz  -C dqmgui_deployment
+```
+
+# 4. Start the installation 
+
+```bash
+bash dqmgui_deployment/deploy_dqmgui.sh do_check_dependencies=0 INSTALLATION_DIR=/data/srv EUID_USER_DQM=$EUID
+```
+
+You can modify the installation directory (`INSTALLATION_DIR`) depending on your needs, but the default one is `/data/srv`.
+
+The installation might take a considerable amount of time, depending on the number of cores available to the machine you're deploying on.
