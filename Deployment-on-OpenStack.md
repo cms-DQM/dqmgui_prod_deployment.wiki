@@ -1,6 +1,6 @@
 TODO
 
-If you already have a Cloud Infrastructure subscription for your CERN account, skip to [Step 5](#5-connect-via-ssh-into-the-machine).
+If you already have a Cloud Infrastructure subscription for your CERN account, skip to [Step 3](#3-create-an-openstack-virtual-machine).
 
 # 1. Enable your Cloud Infrastructure subscription. 
 
