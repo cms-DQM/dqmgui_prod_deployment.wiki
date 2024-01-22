@@ -1,4 +1,4 @@
-The installation package required for installing DQMGUI can either be acquired or built from scratch.
+The installation package required for installing DQMGUI can either be [downloaded](./Acquiring-an-installation-package#download-an-existing-package) or [built from scratch](./Acquiring-an-installation-package#creating-a-custom-installation-package).
 
 # Download an existing package
 
