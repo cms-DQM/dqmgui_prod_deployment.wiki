@@ -1,5 +1,3 @@
-TODO
-
 # 1. Download an installation package
 
 From a computer outside P5, download an installation package from the [`Releases` page](https://github.com/cms-DQM/dqmgui_prod_deployment/releases).
