@@ -11,3 +11,13 @@ You can also download the release with `curl`, e.g. for [this release](https://g
 ```bash
 curl -L https://github.com/cms-DQM/dqmgui_prod_deployment/releases/download/deployment_debug_dqmgui_python3_backup_root_v6-28-10/dqmgui_installation_package.tar.gz --output /tmp/dqmgui_installation_package.tar.gz
 ```
+
+# 2. Transfer the installation package to the P5 machine
+
+From the machine where you downloaded the installation package, run `scp` to transfer the package: 
+
+```bash
+scp -J <point 5 username>@cmsusr.cern.ch /tmp/dqmgui_installation_package.tar.gz <point 5 username>@<point 5 machine name>:/tmp
+```
+
+# 3. Connect to the P5 machine and extract the package
