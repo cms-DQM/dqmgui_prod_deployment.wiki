@@ -1,16 +1,16 @@
-
-
+The installation package required for installing DQMGUI can either be acquired or built from scratch.
 
 # Download an existing package
 
-A selection of pre-made installation packages, curated by the CMS DQM-DC team, can be found in the [`Releases` page](https://github.com/cms-DQM/dqmgui_prod_deployment/releases). These are currently (2024/01) **only available for target machines with Python 3.8** ! 
+A selection of pre-made installation packages, curated by the CMS DQM-DC team, can be found in the [`Releases` page](https://github.com/cms-DQM/dqmgui_prod_deployment/releases). 
 
-The releases differ in the versions of the packages that they include (e.g. ROOT version). 
+The releases differ in the versions of the packages that they include (e.g. ROOT version) and the Python version they target.
 
 Each of the releases contains an installation package under `Assets` (look for the `deployment...tar.gz` file). Select the release that you prefer, and download it to a machine which can access GitHub (e.g. your personal machine you're reading this page from!).
 
-
 # Creating a custom installation package
+
+In case the available packages in the Releases do not fit your needs (e.g. you want to use a different Python version, or ROOT version), you can create a custom installation package.
 
 > **Note:** The machine you use to create an installation package must have the same Python version with the machine that DQMGUI will be deployed on. 
 
@@ -53,4 +53,4 @@ bash download_dependencies.sh
 bash build_installation_package.sh
 ```
 
-This will create `dqmgui_installation_package.tar.gz` in the `/tmp/dqmgui` directory.
+This will create `dqmgui_installation_package.tar.gz` in the `/tmp/dqmgui` directory which you can then copy to the target machine.
