@@ -1,5 +1,7 @@
 TODO
 
+If you already have a Cloud Infrastructure subscription for your CERN account, skip to [Step 5](#5-connect-via-ssh-into-the-machine).
+
 # 1. Enable your Cloud Infrastructure subscription. 
 
 Click [here](https://resources.web.cern.ch/resources/Manage/ListServices.aspx) and enable the `Cloud Infrastructure` service:
