@@ -1,16 +1,16 @@
 TODO
 
-## 1. Enable your Cloud Infrastructure subscription. 
+# 1. Enable your Cloud Infrastructure subscription. 
 
 Click [here](https://resources.web.cern.ch/resources/Manage/ListServices.aspx) and enable the `Cloud Infrastructure` service:
 
 ![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/be7a68ca-fda7-4ba5-b33d-692cc11bdac7)
 
-## 2. Create an SSH key-pair and upload it to OpenStack
+# 2. Create an SSH key-pair and upload it to OpenStack
 
 TODO
 
-## 3. Create an OpenStack Virtual Machine
+# 3. Create an OpenStack Virtual Machine
 
 ![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/5a0c93ed-7923-437a-b195-303b1737a641)
 
@@ -23,9 +23,9 @@ TODO
 Create the instance:
 ![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/73f2f2f2-5280-4a56-aaa1-140b4056eec3)
 
-## 4. Wait for it to be accessible 
+# 4. Wait for it to be accessible 
 
-## 5. Connect via `ssh` into the machine.
+# 5. Connect via `ssh` into the machine.
 
 ```bash
 ssh root@<your-instance-name>
@@ -38,7 +38,7 @@ From outside CERN:
 ssh -J <cern-username>@lxtunnel.cern.ch root@<your-instance-name>
 ```
 
-## 6. Install the required packages.
+# 6. Install the required packages.
 
 Copy the package list from [here](https://github.com/cms-DQM/dqmgui_prod_deployment/blob/main/os_packages.txt)
 
@@ -47,7 +47,7 @@ sudo yum install -y <package list>
 sudo yum remove -y python36  # Just to make sure.
 ```
 
-## 7. Create the necessary directories, users and permissions
+# 7. Create the necessary directories, users and permissions
 
 ```bash
 adduser dqm
@@ -55,4 +55,4 @@ sudo mkdir -p /data/srv
 sudo chown -R dqm /data/srv
 sudo su dqm
 ```
-## TODO 
+# TODO 
