@@ -1,3 +1,4 @@
-Once you have [acquired an installation package](./Step-1:-Acquiring-an-installation-package), you have to now transfer and build it on the target machine.
+Depending on the machine you want to deploy DQMGUI to, there are two options:
 
-TODO
+- [Deployment on Point 5 machines](./Deployment-at-Point-5)
+- [Deployment on OpenStack machines](./Deployment-on-OpenStack)
