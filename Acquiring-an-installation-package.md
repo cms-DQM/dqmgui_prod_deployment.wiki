@@ -1,6 +1,6 @@
 The installation package required for installing DQMGUI can either be [downloaded](./Acquiring-an-installation-package#download-an-existing-package) or [built from scratch](./Acquiring-an-installation-package#creating-a-custom-installation-package).
 
-# Download an existing package
+# Option 1: Download an existing package
 
 A selection of pre-made installation packages, curated by the CMS DQM-DC team, can be found in the [`Releases` page](https://github.com/cms-DQM/dqmgui_prod_deployment/releases). 
 
@@ -8,7 +8,7 @@ The releases differ in the versions of the packages that they include (e.g. ROOT
 
 Each of the releases contains an installation package under `Assets` (look for the `deployment...tar.gz` file). Select the release that you prefer, and download it to a machine which can access GitHub (e.g. your personal machine you're reading this page from!).
 
-# Creating a custom installation package
+# Option 2: Creating a custom installation package
 
 In case the available packages in the Releases do not fit your needs (e.g. you want to use a different Python version, or ROOT version), you can create a custom installation package.
 
