@@ -1,3 +1,5 @@
+The Point 5 machines do not have access to non-CERN resources, meaning that you cannot access GitHub or PyPI. For this reason, you will have to download a DQMGUI installation package and transfer it to your Point 5 machine.
+
 # 1. Download an installation package
 
 From a computer outside P5, download an installation package from the [`Releases` page](https://github.com/cms-DQM/dqmgui_prod_deployment/releases).
