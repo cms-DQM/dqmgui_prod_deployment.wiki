@@ -8,6 +8,6 @@ The new machine constraints were:
 Based on them, this set of installation scripts was created, which:
 
 1. Downloads all required files for an offline installation and
-2. Installs the DQMGUI in the target machine, completely offline, i.e. no internet connection should be required during installation.
+2. Builds and installs the DQMGUI in the target machine, completely offline, i.e. no internet connection should be required during installation.
 
 As of writing (2024/01), this script is still in a testing phase. 
