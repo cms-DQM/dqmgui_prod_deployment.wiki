@@ -6,7 +6,7 @@ The older installation script relied on precompiled libraries and tools being av
 
 We only support the versions you can see under [`Releases`](https://github.com/cms-DQM/dqmgui_prod_deployment/releases/). If you need any other version of any package or Python, please [consider creating a custom installation package](./Acquiring-an-installation-package#option-2-creating-a-custom-installation-package) or contact `cms-dqm-CoreTeam@cern.ch`.
 
-## Will ROOT need to be re-built if I reinstall DQMGUI?
+## Will ROOT need to be re-built every time I reinstall DQMGUI?
 
 No, if you already built ROOT, and you're reinstalling DQMGUI in the same directory, you will not have to build ROOT again, and the installation script will skip this step automatically (by checking the existence of the `thisroot.sh` file in the location `$INSTALLATION_DIR/root`, by default: `/data/srv/root/bin/thisroot.sh`).
 
