@@ -35,7 +35,7 @@ tar -xf /tmp/dqmgui_installation_package.tar.gz  -C dqmgui_deployment
 
 ```bash
 mkdir -p /data/srv
-bash dqmgui_deployment/deploy_dqmgui.sh do_check_dependencies=0 INSTALLATION_DIR=/data/srv EUID_USER_DQM=$EUID
+bash dqmgui_deployment/deploy_dqmgui.sh do_check_dependencies=0 EUID_USER_DQM=$EUID
 ```
 The default installation directory is `/data/srv`. In case you are sharing the machine you are deploying to, it is advisable to modify it by specifying the `INSTALLATION_DIR` argument to the installation script, like so:
 
