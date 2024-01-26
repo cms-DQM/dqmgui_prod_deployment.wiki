@@ -14,7 +14,7 @@ In case the available packages in the Releases do not fit your needs (e.g. you w
 
 > **Note:** The machine you use to create an installation package must have the same Python version with the machine that DQMGUI will be deployed on. 
 
-> **Tip:** You could create a VM with the `RHEL8` base image on [OpenStack](https://openstack.cern.ch/) to create the installation package.
+> **Tip:** You could use a virtual machine with the `RHEL8` base image on [OpenStack](https://openstack.cern.ch/) to create the installation package.
 
 ## 0. Extra requirements
 
