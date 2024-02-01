@@ -47,14 +47,16 @@ Specifically for the **Python version**, make sure:
 
 ## 3. Run the download script
 
+This step will clone all the required repositories and download all the PyPI packages inside the directory of the cloned repository:
+
 ```bash
 bash download_dependencies.sh
 ```
 
 ## 4. Build the package
 
+This step will create a single compressed file named `dqmgui_installation_package.tar.gz` in the `/tmp/dqmgui` directory (by default), which you can then copy to the target machine:
+
 ```bash
 bash build_installation_package.sh
 ```
-
-This will create `dqmgui_installation_package.tar.gz` in the `/tmp/dqmgui` directory which you can then copy to the target machine.
