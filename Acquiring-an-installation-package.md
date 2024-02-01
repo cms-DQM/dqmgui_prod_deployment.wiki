@@ -20,7 +20,7 @@ In case the available packages in the Releases do not fit your needs (e.g. you w
 
 The following are the requirements for the machine where you're going to create the installation package on.
 
-- Any package that provides `curl-config` must be installed on the system you will run this procedure on (e.g. `libcurl4-gnutls-dev`).
+- Any package that provides the `curl-config` executable must be installed on the system you will run this procedure on (e.g. `libcurl4-gnutls-dev`).
 - The `pigz` package installed.
 - The `python<your python version>-pip` package installed. E.g. for `python3.8`, `python38-pip` must be installed.
 - Network access to PyPI and GitHub.
