@@ -1,5 +1,7 @@
 TODO
 
+These instructions are a summary of the official CERN docs, [here](https://clouddocs.web.cern.ch/), which will probably be more up-to-date. Make sure you check the official documentation as well.
+
 If you already have a Cloud Infrastructure subscription for your CERN account, skip to [Step 3](#3-create-an-openstack-virtual-machine).
 
 # 1. Enable your Cloud Infrastructure subscription. 
