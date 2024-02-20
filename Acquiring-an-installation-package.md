@@ -12,9 +12,11 @@ Each of the releases contains an installation package under `Assets` (look for t
 
 In case the available packages in the Releases do not fit your needs (e.g. you want to use a different Python version, or ROOT version), you can create a custom installation package.
 
-> **Note:** The machine you use to create an installation package must have the same Python version with the machine that DQMGUI will be deployed on. 
+> [!NOTE]
+> The machine you use to create an installation package must have the same Python version with the machine that DQMGUI will be deployed on. 
 
-> **Tip:** You could use a virtual machine with the `RHEL8` base image on [OpenStack](https://openstack.cern.ch/) to create the installation package.
+> [!TIP]
+> You could use a virtual machine with the `RHEL8` base image on [OpenStack](https://openstack.cern.ch/) to create the installation package.
 
 ## 0. Extra requirements
 
