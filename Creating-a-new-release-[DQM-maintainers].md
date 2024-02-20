@@ -4,7 +4,7 @@
 This page describes how to create a new [release](https://github.com/cms-DQM/dqmgui_prod_deployment/releases) for the [Legacy] DQMGUI installation package. 
 
 First, decide which versions of the following packages you would like to include in the installation:
-* [`dmwm/deployment`](https://github.com/dmwm/deployment/tags) (You will probably need the latest one. Example: `HG2401b`)
+* [`dmwm/deployment`](https://github.com/dmwm/deployment/tags) (Reminder that this is where the DQMGUI layouts are. You will probably need the latest one. Example: `HG2401b`)
 * [DQMGUI](https://github.com/cms-DQM/dqmgui_prod/releases) (You will also probably need the latest one. Example: `10.0.0`)
 * [ROOT](https://github.com/root-project/root/tags). As of writing (2024/02), version `v6-28-10` is working fine. Any `v6-28-X` version should also work.
 
