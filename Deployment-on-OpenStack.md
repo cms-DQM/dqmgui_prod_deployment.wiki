@@ -85,3 +85,13 @@ firewall-cmd --zone=public --add-port=8070/tcp # online/dev
 firewall-cmd --zone=public --add-port=8080/tcp # offline
 firewall-cmd --zone=public --add-port=8081/tcp # relval
 ```
+
+# 10. Access the DQMGUI
+
+The DQMGUI should now be available at `http://<your VM name>.cern.ch:8030/dqm/dev`.
+
+Replace `<your VM name>` with the name of the Virtual Machine that you created on openstack (e.g. `dev-vm`).
+
+> [!TIP]
+> If you are outside of CERN's network, you will need to tunnel through `lxtunnel.cern.ch` first.
+
