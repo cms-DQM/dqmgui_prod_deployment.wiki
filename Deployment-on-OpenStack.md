@@ -34,15 +34,18 @@ It takes some time for the machine to start up and be accessible through `ssh`.
 # 5. Connect via `ssh` into the machine.
 
 ```bash
-ssh root@<your-instance-name>
+ssh root@<your VM name>.cern.ch
 ```
-> **Note:** You will need to either be inside CERN network, or to tunnel through `lxtunnel.cern.ch` 
+> [!TIP]
+> You will need to either be inside CERN network, or to tunnel through `lxtunnel.cern.ch` 
 
 From outside CERN:
 
 ```bash
-ssh -J <cern-username>@lxtunnel.cern.ch root@<your-instance-name>
+ssh -J <cern-username>@lxtunnel.cern.ch root@<your VM name>.cern.ch
 ```
+
+Replace `<your VM name>` with the name of the Virtual Machine that you created, e.g. `dev-vm`.
 
 # 6. Install the required packages.
 
@@ -90,8 +93,6 @@ firewall-cmd --zone=public --add-port=8081/tcp # relval
 # 10. Access the DQMGUI
 
 The DQMGUI should now be available at `http://<your VM name>.cern.ch:8030/dqm/dev`.
-
-Replace `<your VM name>` with the name of the Virtual Machine that you created on openstack (e.g. `dev-vm`).
 
 > [!TIP]
 > If you are outside of CERN's network, you will need to tunnel through `lxtunnel.cern.ch` first.
