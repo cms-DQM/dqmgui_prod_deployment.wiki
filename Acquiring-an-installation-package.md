@@ -8,7 +8,7 @@ The releases differ in the versions of the packages that they include (e.g. ROOT
 
 Each of the releases contains an installation package under `Assets` (look for the `deployment...tar.gz` file). Select the release that you prefer, and download it to a machine which can access GitHub (e.g. your personal machine you're reading this page from!).
 
-# Option 2: Creating a custom installation package
+# [Advanced] Option 2: Creating a custom installation package
 
 In case the available packages in the Releases do not fit your needs (e.g. you want to use a different Python version, or ROOT version), you can create a custom installation package.
 
