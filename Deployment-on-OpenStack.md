@@ -75,8 +75,9 @@ bash /home/dqm/dqmgui_deployment/deploy_dqmgui.sh
 /data/srv/current/config/dqmgui/manage -f dev start "I did read documentation"
 ```
 
-# 9. Open ports on the firewall (if not already done):
+# 9. Open ports on the firewall:
 
+As the `root` user, run:
 ```bash
 firewall-cmd --list-all-zones
 firewall-cmd --zone=public --add-port=8030/tcp # online
