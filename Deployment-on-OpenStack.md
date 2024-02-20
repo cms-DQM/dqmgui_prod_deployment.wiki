@@ -71,7 +71,10 @@ Download the installation package you would like to deploy from [here](https://g
 curl -L https://github.com/cms-DQM/dqmgui_prod_deployment/releases/download/python_3.8_deployment_HG2401b_dqmgui_10.0.0_root_v6-28-10/dqmgui_python_3.8_deployment_HG2401b_dqmgui_10.0.0_root_v6-28-10.tar.gz --output /tmp/dqmgui_installation_package.tar.gz
 ``` 
 
-# 8. Start the deployment (`dev` flavor):
+> [!NOTE]
+> For advanced users, you can build your own custom package by following the instructions [here](./Acquiring-an-installation-package#advanced-option-2-creating-a-custom-installation-package)
+
+# 9. Start the deployment (`dev` flavor):
 
 ```bash
 cd ~
@@ -84,7 +87,7 @@ bash /home/dqm/dqmgui_deployment/deploy_dqmgui.sh
 /data/srv/current/config/dqmgui/manage -f dev start "I did read documentation"
 ```
 
-# 9. Open ports on the firewall:
+# 10. Open ports on the firewall:
 
 As the `root` user, run:
 ```bash
@@ -96,7 +99,7 @@ firewall-cmd --zone=public --add-port=8080/tcp # offline
 firewall-cmd --zone=public --add-port=8081/tcp # relval
 ```
 
-# 10. Access the DQMGUI
+# 11. Access the DQMGUI
 
 The DQMGUI should now be available at `http://<your VM name>.cern.ch:8030/dqm/dev`.
 
