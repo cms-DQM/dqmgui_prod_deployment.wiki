@@ -61,4 +61,27 @@ sudo mkdir -p /data/srv
 sudo chown -R dqm /data/srv
 sudo su dqm
 ```
-# TODO 
+
+# 8. Start the deployment (`dev` flavor):
+
+```bash
+cd ~
+tar -xf dqmgui_installation_package.tar.gz -C dqmgui_deployment
+
+# Start the deployment script, it will take some time to finish
+bash /home/dqm/dqmgui_deployment/deploy_dqmgui.sh
+
+# Start all the services
+/data/srv/current/config/dqmgui/manage -f dev start "I did read documentation"
+```
+
+# 9. Open ports on the firewall (if not already done):
+
+```bash
+firewall-cmd --list-all-zones
+firewall-cmd --zone=public --add-port=8030/tcp # online
+firewall-cmd --zone=public --add-port=8060/tcp # dev
+firewall-cmd --zone=public --add-port=8070/tcp # online/dev
+firewall-cmd --zone=public --add-port=8080/tcp # offline
+firewall-cmd --zone=public --add-port=8081/tcp # relval
+```
