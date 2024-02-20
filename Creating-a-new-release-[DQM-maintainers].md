@@ -8,7 +8,7 @@ First, decide which versions of the following packages you would like to include
 * [DQMGUI](https://github.com/cms-DQM/dqmgui_prod/releases) (You will also probably need the latest one. Example: `10.0.0`)
 * [ROOT](https://github.com/root-project/root/tags). As of writing (2024/02), version `v6-28-10` is working fine. Any `v6-28-X` version should also work.
 
-Then check that the installation package you want to create already exists in the [releases](https://github.com/cms-DQM/dqmgui_prod_deployment/releases) page. All releases are named with the following convention: 
+Then check that the installation package you want to create does not already exist in the [releases](https://github.com/cms-DQM/dqmgui_prod_deployment/releases) page. All releases are named with the following convention: 
 
 python\_`Python version`\_deployment\_`DMWM_GIT_TAG`\_dqmgui\_`DQMGUI_GIT_TAG`\_root\_`ROOT_GIT_TAG`. 
 
