@@ -63,6 +63,13 @@ sudo chown -R dqm /data/srv
 sudo su dqm
 ```
 
+If deploying an `online` flavor, create the following directories as well:
+```bash
+# Data directory
+sudo mkdir -p /dqmdata/dqm
+sudo chown -R dqm /dqmdata
+```
+
 # 8. Get an installation package
 
 Download the installation package you would like to deploy from [here](https://github.com/cms-DQM/dqmgui_prod_deployment/releases), under `Assets`. For example:
