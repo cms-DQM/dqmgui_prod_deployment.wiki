@@ -18,8 +18,8 @@ A ROOT rebuild is required for the following cases:
 
 Two cases:
 
-1. You want to create a new release, which you cannot find under [Releases](https://github.com/cms-DQM/dqmgui_prod_deployment/releases). This means that you want to change a version of the packages downloaded, e.g.
-DQMGUI, or DMWM's deployment.
+1. You want to create a new release, which you cannot find under [Releases](https://github.com/cms-DQM/dqmgui_prod_deployment/releases). This usually means that you want to change the version of the packages downloaded, e.g.
+DQMGUI, or DMWM's deployment (e.g. a newer `HG` tag).
 
 2. You want to update an *existing* release (less common, probably for debugging reasons): The release you are
 looking for exists, but some of the packages downloaded in this release have been updated, using the same tag/reference/branch name. For example, if you want to include a development branch of DQMGUI (e.g. `dev`), the DQMGUI `dev` branch may be updated, but the installation package that has been created cloned an older version of the `dev` branch.
