@@ -9,7 +9,7 @@ Each of the releases contains an installation package under `Assets` (look for t
 You can also download the release with `curl`, e.g. for [this release](https://github.com/cms-DQM/dqmgui_prod_deployment/releases/tag/python_3.8_deployment_HG2401b_dqmgui_10.0.0_root_v6-28-10):
 
 ```bash
-curl -L https://github.com/cms-DQM/dqmgui_prod_deployment/releases/download/python_3.8_deployment_HG2401b_dqmgui_10.0.0_root_v6-28-10/dqmgui_python_3.8_deployment_HG2401b_dqmgui_10.0.0_root_v6-28-10.tar.gz --output /tmp/dqmgui_installation_package.tar.gz
+curl -L https://github.com/cms-DQM/dqmgui_prod_deployment/releases/download/python_3.8_deployment_HG2401b_dqmgui_10.0.0_root_v6-28-10/dqmgui_python_3.8_deployment_HG2401b_dqmgui_10.0.0_root_v6-28-10.tar.gz -O
 ```
 
 # 2. Transfer the installation package to the P5 machine
@@ -17,7 +17,7 @@ curl -L https://github.com/cms-DQM/dqmgui_prod_deployment/releases/download/pyth
 From the machine where you downloaded the installation package, run `scp` to transfer the package: 
 
 ```bash
-scp -J <point 5 username>@cmsusr.cern.ch /tmp/dqmgui_installation_package.tar.gz <point 5 username>@<point 5 machine name>:/tmp
+scp -J <point 5 username>@cmsusr.cern.ch dqmgui_python_3.8_deployment_HG2401b_dqmgui_10.0.0_root_v6-28-10.tar.gz <point 5 username>@<point 5 machine name>:/tmp
 ```
 
 # 3. Connect to the P5 machine and extract the package
@@ -28,7 +28,7 @@ From within the machine where you transferred the installation package to, run:
 sudo su <your pro user>
 cd ~
 mkdir -p dqmgui_deployment
-tar -xf /tmp/dqmgui_installation_package.tar.gz  -C dqmgui_deployment
+tar -xf /tmp/dqmgui_python_3.8_deployment_HG2401b_dqmgui_10.0.0_root_v6-28-10.tar.gz -C dqmgui_deployment
 ```
 
 # 4. Start the installation 
