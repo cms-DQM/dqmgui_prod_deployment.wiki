@@ -47,7 +47,7 @@ Replace `<your VM name>` with the name of the Virtual Machine that you created, 
 
 # 6. Install the required packages.
 
-Copy the package list from [here](https://github.com/cms-DQM/dqmgui_prod_deployment/blob/main/os_packages.txt)
+Copy the package list from [here](https://github.com/cms-DQM/dqmgui_prod_deployment/blob/main/os_packages.txt).
 
 ```bash
 sudo yum install -y <package list>
