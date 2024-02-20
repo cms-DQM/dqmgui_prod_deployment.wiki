@@ -1,6 +1,4 @@
-TODO
-
-These instructions are a summary of the official CERN docs, [here](https://clouddocs.web.cern.ch/), which will probably be more up-to-date. Make sure you check the official documentation as well.
+These instructions are a combination of the official CERN docs, [here](https://clouddocs.web.cern.ch/) (which will probably be more up-to-date), augmented with instructions for DQMGUI. Make sure you check the official CERN OpenStack documentation as well.
 
 If you already have a Cloud Infrastructure subscription for your CERN account, skip to [Step 3](#3-create-an-openstack-virtual-machine).
 
@@ -65,11 +63,19 @@ sudo chown -R dqm /data/srv
 sudo su dqm
 ```
 
+# 8. Get an installation package
+
+Download the installation package you would like to deploy from [here](https://github.com/cms-DQM/dqmgui_prod_deployment/releases), under `Assets`. For example:
+
+```bash
+curl -L https://github.com/cms-DQM/dqmgui_prod_deployment/releases/download/python_3.8_deployment_HG2401b_dqmgui_10.0.0_root_v6-28-10/dqmgui_python_3.8_deployment_HG2401b_dqmgui_10.0.0_root_v6-28-10.tar.gz --output /tmp/dqmgui_installation_package.tar.gz
+``` 
+
 # 8. Start the deployment (`dev` flavor):
 
 ```bash
 cd ~
-tar -xf dqmgui_installation_package.tar.gz -C dqmgui_deployment
+tar -xf /tmp/dqmgui_installation_package.tar.gz -C dqmgui_deployment
 
 # Start the deployment script, it will take some time to finish
 bash /home/dqm/dqmgui_deployment/deploy_dqmgui.sh
