@@ -9,4 +9,5 @@
   * [OpenStack](./Deployment-on-OpenStack)
 * Advanced
   * [Acquiring an installation package](./Acquiring-an-installation-package)
+  * [Creating a new release (DQM Maintainers only)](./Creating-a-new-release-[DQM-maintainers])
 * [FAQ](./FAQ)
