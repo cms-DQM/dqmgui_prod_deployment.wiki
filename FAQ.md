@@ -4,7 +4,7 @@ The older installation script relied on precompiled libraries and tools being av
 
 ## Is there an installation package available for Python X.Y or ROOT X.Y.Z or DMQM/Deployment `HGXXYYz`?
 
-We only support the versions you can see under [`Releases`](https://github.com/cms-DQM/dqmgui_prod_deployment/releases/). If you need any other version of any package or Python, please [consider creating a custom installation package](./Acquiring-an-installation-package#option-2-creating-a-custom-installation-package) or contact `cms-dqm-CoreTeam@cern.ch`. For DQM maintainers, see [here](https://github.com/cms-DQM/dqmgui_prod_deployment/wiki/Creating-a-new-release-%5BDQM-maintainers%5D).
+We only support the versions you can see under [`Releases`](https://github.com/cms-DQM/dqmgui_prod_deployment/releases/). If you need any other version of any package or Python, please [consider creating a custom installation package](./Acquiring-an-installation-package#advanced-option-2-creating-a-custom-installation-package) or contact `cms-dqm-CoreTeam@cern.ch`. For DQM maintainers, see [here](https://github.com/cms-DQM/dqmgui_prod_deployment/wiki/Creating-a-new-release-%5BDQM-maintainers%5D).
 
 ## Will ROOT need to be re-built every time I reinstall DQMGUI?
 
