@@ -22,7 +22,7 @@ Two cases:
 DQMGUI, or DMWM's deployment (e.g. a newer `HG` tag).
 
 2. You want to update an *existing* release (less common, probably for debugging reasons): The release you are
-looking for exists, but some of the packages downloaded in this release have been updated, using the same tag/reference/branch name. For example, if you want to include a development branch of DQMGUI (e.g. `dev128`), the DQMGUI `dev128` branch may be updated, but the installation package that has been created cloned an older version of the `dev` branch.
+looking for exists, but some of the packages downloaded in this release have been updated, using the same tag/reference/branch name. For example, if you want to include a development branch of DQMGUI (e.g. `dev128`), the DQMGUI `dev128` branch may be updated, but the installation package that has been created cloned an older version of the `dev128` branch.
 
 ## Why are you not using the RHEL8-supplied `root` package?
 This package is built for python3.6, making it incompatible with python3.8. Hence, we need to build it from source with python3.8.
