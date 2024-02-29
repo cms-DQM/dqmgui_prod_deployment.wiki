@@ -104,7 +104,7 @@ firewall-cmd --zone=public --add-port=8060/tcp # dev
 
 # 11. Access the DQMGUI
 
-The DQMGUI should now be available at `http://<your VM name>.cern.ch:8030/dqm/dev`.
+The DQMGUI should now be available at `http://<your VM name>.cern.ch:8060/dqm/dev`.
 
 > [!TIP]
 > If you are outside of CERN's network, you will need to tunnel through `lxtunnel.cern.ch` first.
