@@ -6,7 +6,7 @@ A selection of pre-made installation packages, curated by the CMS DQM-DC team, c
 
 The releases differ in the versions of the packages that they include (e.g. ROOT version) and the Python version they target.
 
-Each of the releases contains an installation package under `Assets` (look for the `deployment...tar.gz` file). Select the release that you prefer, and download it to a machine which can access GitHub (e.g. your personal machine you're reading this page from!).
+Each of the releases contains an installation package under `Assets` (look for the `dqmgui...tar.gz` file). Select the release that you prefer, and download it to a machine which can access GitHub (e.g. your personal machine you're reading this page from!).
 
 # [Advanced] Option 2: Creating a custom installation package
 
