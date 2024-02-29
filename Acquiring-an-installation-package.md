@@ -26,7 +26,7 @@ The following are the requirements for the machine where you're going to create 
 - The `pigz` package installed.
 - The `python<your python version>-pip` package installed. E.g. for `python3.8`, `python38-pip` must be installed.
 - Network access to PyPI and GitHub.
-- Python 3 installed (the same version with the target machine where the GUI will be installed in).
+- Python >= 3.6 installed (the same version with the target machine where the GUI will be installed in).
  
 ## 1. Clone/Download the deployment source code 
 
