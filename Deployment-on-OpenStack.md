@@ -88,7 +88,7 @@ cd ~
 tar -xf /tmp/dqmgui_installation_package.tar.gz -C dqmgui_deployment
 
 # Start the deployment script, it will take some time to finish
-bash /home/dqm/dqmgui_deployment/deploy_dqmgui.sh
+bash /home/dqm/dqmgui_deployment/deploy_dqmgui.sh do_preliminary_checks=0
 
 # Start all the services
 /data/srv/current/config/dqmgui/manage -f dev start "I did read documentation"
