@@ -35,7 +35,7 @@ tar -xf /tmp/dqmgui_python_3.8_deployment_HG2401b_dqmgui_10.0.0_root_v6-28-10.ta
 
 ```bash
 mkdir -p /data/srv
-bash dqmgui_deployment/deploy_dqmgui.sh do_check_dependencies=0 EUID_USER_DQM=$EUID
+bash dqmgui_deployment/deploy_dqmgui.sh do_check_dependencies=0
 ```
 The default installation directory is `/data/srv`. In case you are sharing the machine you are deploying to, it is advisable to modify it by specifying the `INSTALLATION_DIR` argument to the installation script, like so:
 
