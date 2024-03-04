@@ -41,7 +41,7 @@ The default installation directory is `/data/srv`. In case you are sharing the m
 
 ```bash
 mkdir -p /data/ecal/srv
-bash dqmgui_deployment/deploy_dqmgui.sh do_check_dependencies=0 INSTALLATION_DIR=/data/ecal/srv EUID_USER_DQM=$EUID
+bash dqmgui_deployment/deploy_dqmgui.sh do_check_dependencies=0 INSTALLATION_DIR=/data/ecal/srv
 ```
 
 The installation might take a considerable amount of time, depending on the number of cores available to the machine you're deploying on.
