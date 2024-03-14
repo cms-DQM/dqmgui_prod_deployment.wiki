@@ -85,6 +85,7 @@ curl -L https://github.com/cms-DQM/dqmgui_prod_deployment/releases/download/pyth
 
 ```bash
 cd ~
+mkdir -p dqmgui_deployment
 tar -xf /tmp/dqmgui_installation_package.tar.gz -C dqmgui_deployment
 
 # Start the deployment script, it will take some time to finish
