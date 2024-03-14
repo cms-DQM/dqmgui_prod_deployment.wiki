@@ -51,7 +51,7 @@ Copy the package list from [here](https://github.com/cms-DQM/dqmgui_prod_deploym
 
 ```bash
 sudo yum install -y <package list>
-sudo yum remove -y python36  # Just to make sure.
+sudo alternatives --set python3 /usr/bin/python3.8
 ```
 
 # 7. Create the necessary directories, users and permissions
