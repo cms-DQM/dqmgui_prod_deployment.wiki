@@ -27,7 +27,7 @@ looking for exists, but some of the packages downloaded in this release have bee
 ## Why are you not using the RHEL8-supplied `root` package?
 This package is built for python3.6, making it incompatible with python3.8. Hence, we need to build it from source with python3.8.
 
-## How do I get access to the DQMGUI's python environment and/or root installation?
+## How do I get access to the DQMGUI's python environment and/or the `root` executable?
 
 Find the `env.sh` file inside your DQMGUI installation and `source` it.
 
