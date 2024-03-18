@@ -11,7 +11,7 @@ We only support the versions you can see under [`Releases`](https://github.com/c
 No, if you already built ROOT, and you're reinstalling DQMGUI in the same directory, you will not have to build ROOT again, and the installation script will skip this step automatically (by checking the existence of the `thisroot.sh` file in the location `$INSTALLATION_DIR/root`, by default: `/data/srv/root/bin/thisroot.sh`).
 
 A ROOT rebuild is required for the following cases:
-- You're deploying DQMGUI with a different Python version than the one used to build ROOT the first time.
+- You're deploying DQMGUI with a different Python version than the one used to build ROOT the first time. This means that `PyROOT` will need to be re-built for the new Python version.
 - You're deploying a new version of ROOT. 
 
 ## When do I need to re-trigger the GitHub actions of this repository?
