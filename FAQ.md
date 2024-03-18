@@ -14,15 +14,6 @@ A ROOT rebuild is required for the following cases:
 - You're deploying DQMGUI with a different Python version than the one used to build ROOT the first time.
 - You're deploying a new version of ROOT. 
 
-## When do I need to re-trigger the GitHub actions of this repository?
-
-Two cases:
-
-1. You want to create a new release, which you cannot find under [Releases](https://github.com/cms-DQM/dqmgui_prod_deployment/releases). This usually means that you want to change the version of the packages downloaded, e.g.
-DQMGUI, or DMWM's deployment (e.g. a newer `HG` tag).
-
-2. You want to update an *existing* release (less common, probably for debugging reasons): The release you are
-looking for exists, but some of the packages downloaded in this release have been updated, using the same tag/reference/branch name. For example, if you want to include a development branch of DQMGUI (e.g. `dev128`), the DQMGUI `dev128` branch may be updated, but the installation package that has been created cloned an older version of the `dev128` branch.
 
 ## Why are you not using the RHEL8-supplied `root` package?
 The default RHEL8-supplied package is built for python3.6, making it incompatible with python3.8. Hence, we need to build it from source with python3.8.
@@ -39,3 +30,14 @@ source $(find /data/srv/current/ -name "env.sh" | head -1)
 
 > [!NOTE]
 > You will need to modify `/data/srv/current` if you chose a custom `INSTALLATION_DIR` during installation.
+
+
+## [DQM Maintainers] When do I need to re-trigger the GitHub actions of this repository?
+
+Two cases:
+
+1. You want to create a new release, which you cannot find under [Releases](https://github.com/cms-DQM/dqmgui_prod_deployment/releases). This usually means that you want to change the version of the packages downloaded, e.g.
+DQMGUI, or DMWM's deployment (e.g. a newer `HG` tag).
+
+2. You want to update an *existing* release (less common, probably for debugging reasons): The release you are
+looking for exists, but some of the packages downloaded in this release have been updated, using the same tag/reference/branch name. For example, if you want to include a development branch of DQMGUI (e.g. `dev128`), the DQMGUI `dev128` branch may be updated, but the installation package that has been created cloned an older version of the `dev128` branch.
