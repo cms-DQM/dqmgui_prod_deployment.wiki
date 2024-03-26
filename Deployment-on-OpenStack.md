@@ -10,7 +10,7 @@ Click [here](https://resources.web.cern.ch/resources/Manage/ListServices.aspx) a
 
 # 2. Create an SSH key-pair and upload it to OpenStack
 
-TODO
+Instructions [here](https://clouddocs.web.cern.ch/tutorial/create_your_openstack_profile.html#create-your-openstack-keypair).
 
 # 3. Create an OpenStack Virtual Machine
 
