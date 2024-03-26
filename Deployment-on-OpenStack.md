@@ -72,7 +72,10 @@ sudo chown -R dqm /dqmdata
 
 # 8. Get an installation package
 
-Download the installation package you would like to deploy from [here](https://github.com/cms-DQM/dqmgui_prod_deployment/releases).** It's preferable to get the latest one, for python3.8.**
+Download the installation package you would like to deploy from [here](https://github.com/cms-DQM/dqmgui_prod_deployment/releases).
+
+> [!INFO]
+> It's preferable to get the latest release for python3.8
 
 For example, for version [python_3.8_deployment_HG2402b_dqmgui_10.0.1_root_v6-28-10](https://github.com/cms-DQM/dqmgui_prod_deployment/releases/tag/python_3.8_deployment_HG2402b_dqmgui_10.0.1_root_v6-28-10):
 
