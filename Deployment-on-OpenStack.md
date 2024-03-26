@@ -17,8 +17,7 @@ Instructions [here](https://clouddocs.web.cern.ch/tutorial/create_your_openstack
 ![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/5a0c93ed-7923-437a-b195-303b1737a641)
 
 ![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/728be1b5-64c4-4efc-b596-f8e951f1e809)
-
-![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/a8e7de49-d6da-470c-afd9-9410ac48d170)
+![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/153a4ec1-32db-44c1-a112-833e3c566bc1)
 
 ![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/bc3aa2ad-efa4-4e69-90c4-e52265b9d27d)
 
