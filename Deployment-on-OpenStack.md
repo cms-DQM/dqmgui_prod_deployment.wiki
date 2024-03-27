@@ -119,6 +119,6 @@ The DQMGUI should now be available at `http://<your VM name>.cern.ch:8060/dqm/de
 > [!TIP]
 > If you are outside of CERN's network, you will need to forward the VM's port to your computer. This can
 > be done either:
+> - By using `ssh`: `ssh -L 8060:root@<your VM name>.cern.ch:8060 -J <cern-username>@lxtunnel.cern.ch root@<your VM name>.cern.ch`, or
 > - From within your browser, look for "Proxy" in the settings.
-> - By using `ssh`: `ssh -L 8060:root@<your VM name>.cern.ch:8060 -J <cern-username>@lxtunnel.cern.ch root@<your VM name>.cern.ch` 
 
