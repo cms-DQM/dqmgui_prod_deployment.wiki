@@ -35,15 +35,12 @@ It takes some time for the machine to start up and be accessible through `ssh`.
 ssh root@<your VM name>.cern.ch
 ```
 > [!TIP]
-> You will need to either be inside CERN network, or to tunnel through `lxtunnel.cern.ch` 
-
-From outside CERN:
-
-```bash
-ssh -J <cern-username>@lxtunnel.cern.ch root@<your VM name>.cern.ch
-```
-
-Replace `<your VM name>` with the name of the Virtual Machine that you created, e.g. `dev-vm`.
+> You will need to either be inside CERN network, or to tunnel through `lxtunnel.cern.ch` with `ssh`'s `-J` flag.
+> For example, from outside CERN:
+>```bash
+> ssh -J <cern-username>@lxtunnel.cern.ch root@<your VM name>.cern.ch
+> ```
+> Replace `<your VM name>` with the name of the Virtual Machine that you created, e.g. `dev-vm`.
 
 # 6. Install the required packages.
 
@@ -86,7 +83,7 @@ curl -L https://github.com/cms-DQM/dqmgui_prod_deployment/releases/download/pyth
 > [!NOTE]
 > For advanced users, you can build your own custom package by following the instructions [here](./Acquiring-an-installation-package#advanced-option-2-creating-a-custom-installation-package)
 
-# 9. Start the deployment (`dev` flavor):
+# 9. Start the deployment (`dev` flavor)
 
 ```bash
 cd ~
@@ -100,12 +97,16 @@ bash /home/dqm/dqmgui_deployment/deploy_dqmgui.sh do_preliminary_checks=0
 /data/srv/current/config/dqmgui/manage -f dev start "I did read documentation"
 ```
 
-# 10. Open ports on the firewall:
+> [!TIP]
+> You can specify a different flavor of the DQMGUI if needed, e.g. `online`. 
+
+# 10. Open the VM's firewall ports
 
 As the `root` user, run:
 ```bash
 firewall-cmd --list-all-zones
-firewall-cmd --zone=public --add-port=8060/tcp # dev
+firewall-cmd --zone=public --add-port=8060/tcp # For the dev flavor
+firewall-cmd --zone=public --add-port=8070/tcp # For the online-dev flavor
 ```
 
 # 11. Access the DQMGUI
@@ -113,5 +114,11 @@ firewall-cmd --zone=public --add-port=8060/tcp # dev
 The DQMGUI should now be available at `http://<your VM name>.cern.ch:8060/dqm/dev`.
 
 > [!TIP]
-> If you are outside of CERN's network, you will need to tunnel through `lxtunnel.cern.ch` first.
+> If you started the `online` flavor, use the `8070` port instead.
+
+> [!TIP]
+> If you are outside of CERN's network, you will need to forward the VM's port to your computer. This can
+> be done either:
+> - From within your browser, look for "Proxy" in the settings.
+> - By using `ssh`: `ssh -L 8060:root@<your VM name>.cern.ch:8060 -J <cern-username>@lxtunnel.cern.ch root@<your VM name>.cern.ch` 
 
