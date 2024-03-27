@@ -114,7 +114,7 @@ firewall-cmd --zone=public --add-port=8070/tcp # For the online-dev flavor
 The DQMGUI should now be available at `http://<your VM name>.cern.ch:8060/dqm/dev`.
 
 > [!TIP]
-> If you started the `online` flavor, use the `8070` port instead.
+> If you started the `online` flavor, use port `8070` instead.
 
 > [!TIP]
 > If you are outside of CERN's network, you will need to forward the VM's port to your computer. This can
