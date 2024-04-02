@@ -14,6 +14,21 @@ Instructions [here](https://clouddocs.web.cern.ch/tutorial/create_your_openstack
 
 # 3. Create an OpenStack Virtual Machine
 
+Go to [CERN's OpenStack](https://openstack.cern.ch/).
+
+Make sure you're under your personal project:
+
+![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/0a32ce59-cafa-4670-83af-f9fa3a4629ef)
+
+Go to `Project`->`Compute`->`Instances`: 
+
+![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/5f09dfed-f991-46ae-8849-6e9f04985c7f)
+
+Click on `Launch Instance`:
+
+![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/10e3f112-222f-496a-aa86-8f1a01bed8eb)
+
+
 ![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/5a0c93ed-7923-437a-b195-303b1737a641)
 
 ![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/728be1b5-64c4-4efc-b596-f8e951f1e809)
