@@ -122,6 +122,9 @@ As the `root` user, run:
 firewall-cmd --list-all-zones
 firewall-cmd --zone=public --add-port=8060/tcp # For the dev flavor
 firewall-cmd --zone=public --add-port=8070/tcp # For the online-dev flavor
+firewall-cmd --zone=public --add-port=8080/tcp # For the offline flavor
+firewall-cmd --zone=public --add-port=8081/tcp # For the relval flavor
+
 ```
 
 # 11. Access the DQMGUI
