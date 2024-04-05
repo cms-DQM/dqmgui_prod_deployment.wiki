@@ -7,6 +7,7 @@ Below is a list of the values that you will most probably need to change to cust
 | Variable name | Description |Default value |
 |---------------|-------------|--------------|
 | `INSTALLATION_DIR` | The directory to install the GUI into. It should be writable by the user running the script | `/data/srv` |
+| `EXECUTE_ALL_STEPS` | Configures whether the script should go through all the installation steps required. If you would like to selectively run only one of the installation steps, set this to `0` and enable the specific installation step to `1`, e.g. `do_install_crontab=1`.  | `1` |
 
 ## [Debug] Selectively run parts of the installation script
 
