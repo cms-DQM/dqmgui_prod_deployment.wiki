@@ -31,6 +31,17 @@ source $(find /data/srv/current/ -name "env.sh" | head -1)
 > [!NOTE]
 > You will need to modify `/data/srv/current` if you chose a custom `INSTALLATION_DIR` during installation.
 
+## Can I have CMSSW installed on the machine?
+
+Yes. Follow the instructions [here](https://abpcomputing.web.cern.ch/guides/openstackCS8/#install-afseosetc) to install AFS, EOS and CVMFS. 
+
+Once this is done, run:
+
+```bash
+kinit <your CERN username>@CERN.CH
+export PATH=$PATH:/cvmfs/cms.cern.ch/common
+```
+You should now have access to commands like `scram`.
 
 ## [DQM Maintainers] When do I need to re-trigger the GitHub actions of this repository?
 
