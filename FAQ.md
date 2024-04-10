@@ -28,6 +28,11 @@ To do so, run:
 source $(find /data/srv/current/ -name "env.sh" | head -1)
 ```
 
+
+> [!TIP]
+> This step is needed if you want to use commands like `visDQMUpload`.
+
+
 > [!NOTE]
 > You will need to modify `/data/srv/current` if you chose a custom `INSTALLATION_DIR` during installation.
 
