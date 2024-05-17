@@ -14,7 +14,3 @@ Each [release](https://github.com/cms-DQM/dqmgui_prod_deployment/releases) consi
 - [`dmwm/deployment`](https://github.com/dmwm/deployment/)
 - [DQMGUI](https://github.com/cms-DQM/dqmgui_prod)
 - [ROOT](https://github.com/root-project/root/)
-
-
-> [!WARNING]
-> As of writing (2024/01), this script is still in a testing phase. 
