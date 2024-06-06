@@ -59,7 +59,7 @@ ssh root@<your VM name>.cern.ch
 
 # 6. Install the required packages.
 
-Copy the package list from [here](https://github.com/cms-DQM/dqmgui_prod_deployment/blob/main/os_packages.txt).
+Run:
 
 ```bash
 sudo yum install -y $(curl -L https://raw.githubusercontent.com/cms-DQM/dqmgui_prod_deployment/main/os_packages.txt)
