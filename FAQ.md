@@ -14,6 +14,9 @@ A ROOT rebuild is required for the following cases:
 - You're deploying DQMGUI with a different Python version than the one used to build ROOT the first time.
 - You're deploying a new version of ROOT. 
 
+## The ROOT building stage fails due to some missing library. Why?
+
+This is probably not the first time you run the installation, and you probably interrupted the ROOT build. Cleanup the `/tmp/root_build` directory and try again.
 
 ## Why are you not using the RHEL8-supplied `root` package?
 The default RHEL8-supplied package is built for python3.6, making it incompatible with python3.8. Hence, we need to build it from source with python3.8.
