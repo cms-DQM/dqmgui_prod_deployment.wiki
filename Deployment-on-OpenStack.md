@@ -116,7 +116,7 @@ bash /home/dqm/dqmgui_deployment/deploy_dqmgui.sh do_preliminary_checks=0
 > You can specify a different flavor of the DQMGUI if needed, e.g. `online`. 
 
 > [!TIP]
-> The deployment will take a long time, the first time you run it, due to having to build ROOT. For 4 CPU cores, it might take up to 1.5 hours.
+> The deployment will take a long time, the first time you run it, due to having to build ROOT. For 2 CPU cores and 4GB RAM, it might take up to 1.5 hours.
 
 # 10. Open the VM's firewall ports
 
