@@ -28,3 +28,6 @@ If the exact version does not exist:
 ![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/4f61978e-3b0d-4d54-a672-30de47791f37)
 
 4. After ~2minutes, the new release will be found in the [releases page](https://github.com/cms-DQM/dqmgui_prod_deployment/releases).
+
+> [!NOTE]
+> If the `Re-run all jobs` button is not available, go to the [`Labels` page](https://github.com/cms-DQM/dqmgui_prod_deployment/labels) and create a new one. This will also trigger the workflow to create the deployment package.
