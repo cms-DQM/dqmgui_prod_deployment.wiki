@@ -14,7 +14,7 @@ curl -L https://github.com/cms-DQM/dqmgui_prod_deployment/releases/download/pyth
 
 # 2. Transfer the installation package to the P5 machine
 
-From the machine where you downloaded the installation package, run `scp` to transfer the package: 
+From the machine where you downloaded the installation package, run `scp` to transfer the package:
 
 ```bash
 scp -J <point 5 username>@cmsusr.cern.ch dqmgui_python_3.8_deployment_HG2401b_dqmgui_10.0.0_root_v6-28-10.tar.gz <point 5 username>@<point 5 machine name>:/tmp
@@ -31,12 +31,13 @@ mkdir -p dqmgui_deployment
 tar -xf /tmp/dqmgui_python_3.8_deployment_HG2401b_dqmgui_10.0.0_root_v6-28-10.tar.gz -C dqmgui_deployment
 ```
 
-# 4. Start the installation 
+# 4. Start the installation
 
 ```bash
 mkdir -p /data/srv
 bash dqmgui_deployment/deploy_dqmgui.sh do_check_dependencies=0
 ```
+
 The default installation directory is `/data/srv`. In case you are sharing the machine you are deploying to, it is advisable to modify it by specifying the `INSTALLATION_DIR` argument to the installation script, like so:
 
 ```bash

@@ -2,7 +2,7 @@ These instructions are a combination of the official CERN docs, [here](https://c
 
 If you already have a Cloud Infrastructure subscription for your CERN account, skip to [Step 3](#3-create-an-openstack-virtual-machine).
 
-# 1. Enable your Cloud Infrastructure subscription. 
+# 1. Enable your Cloud Infrastructure subscription.
 
 Click [here](https://resources.web.cern.ch/resources/Manage/ListServices.aspx) and enable the `Cloud Infrastructure` service:
 
@@ -20,14 +20,13 @@ Make sure you're under your personal project:
 
 ![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/0a32ce59-cafa-4670-83af-f9fa3a4629ef)
 
-Go to `Project`->`Compute`->`Instances`: 
+Go to `Project`->`Compute`->`Instances`:
 
 ![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/5f09dfed-f991-46ae-8849-6e9f04985c7f)
 
 Click on `Launch Instance`:
 
 ![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/10e3f112-222f-496a-aa86-8f1a01bed8eb)
-
 
 ![image](https://github.com/cms-DQM/dqmgui_prod_deployment/assets/8612771/5a0c93ed-7923-437a-b195-303b1737a641)
 
@@ -49,12 +48,15 @@ It takes some time for the machine to start up and be accessible through `ssh`.
 ```bash
 ssh root@<your VM name>.cern.ch
 ```
+
 > [!TIP]
 > You will need to either be inside CERN network, or to tunnel through `lxtunnel.cern.ch` with `ssh`'s `-J` flag.
 > For example, from outside CERN:
->```bash
+>
+> ```bash
 > ssh -J <cern-username>@lxtunnel.cern.ch root@<your VM name>.cern.ch
 > ```
+>
 > Replace `<your VM name>` with the name of the Virtual Machine that you created, e.g. `dev-vm`.
 
 # 6. Install the required packages.
@@ -76,6 +78,7 @@ sudo su dqm
 ```
 
 If deploying an `online` flavor, create the following directories as well:
+
 ```bash
 # Data directory
 sudo mkdir -p /dqmdata/dqm
@@ -93,7 +96,7 @@ For example, for version [python_3.8_deployment_HG2402b_dqmgui_10.0.1_root_v6-28
 
 ```bash
 curl -L https://github.com/cms-DQM/dqmgui_prod_deployment/releases/download/python_3.8_deployment_HG2402b_dqmgui_10.0.1_root_v6-28-10/dqmgui_python_3.8_deployment_HG2402b_dqmgui_10.0.1_root_v6-28-10.tar.gz --output /tmp/dqmgui_installation_package.tar.gz
-``` 
+```
 
 > [!NOTE]
 > For advanced users, you can build your own custom package by following the instructions [here](./Acquiring-an-installation-package#advanced-option-2-creating-a-custom-installation-package)
@@ -113,7 +116,7 @@ bash /home/dqm/dqmgui_deployment/deploy_dqmgui.sh do_preliminary_checks=0
 ```
 
 > [!TIP]
-> You can specify a different flavor of the DQMGUI if needed, e.g. `online`. 
+> You can specify a different flavor of the DQMGUI if needed, e.g. `online`.
 
 > [!TIP]
 > The deployment will take a long time, the first time you run it, due to having to build ROOT. For 2 CPU cores and 4GB RAM, it might take up to 1.5 hours.
@@ -121,6 +124,7 @@ bash /home/dqm/dqmgui_deployment/deploy_dqmgui.sh do_preliminary_checks=0
 # 10. Open the VM's firewall ports
 
 As the `root` user, run:
+
 ```bash
 firewall-cmd --list-all-zones
 firewall-cmd --zone=public --add-port=8060/tcp # For the dev flavor
@@ -140,6 +144,6 @@ The DQMGUI should now be available at `http://<your VM name>.cern.ch:8060/dqm/de
 > [!TIP]
 > If you are outside of CERN's network, you will need to forward the VM's port to your computer. This can
 > be done either:
+>
 > - By using `ssh`: `ssh -L 8060:root@<your VM name>.cern.ch:8060 -J <cern-username>@lxtunnel.cern.ch root@<your VM name>.cern.ch`, or
 > - From within your browser, look for "Proxy" in the settings.
-

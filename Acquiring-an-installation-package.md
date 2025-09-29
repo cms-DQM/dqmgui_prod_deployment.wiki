@@ -2,7 +2,7 @@ The installation package required for installing DQMGUI can either be [downloade
 
 # Option 1: Download an existing package
 
-A selection of pre-made installation packages, curated by the CMS DQM-DC team, can be found in the [`Releases` page](https://github.com/cms-DQM/dqmgui_prod_deployment/releases). 
+A selection of pre-made installation packages, curated by the CMS DQM-DC team, can be found in the [`Releases` page](https://github.com/cms-DQM/dqmgui_prod_deployment/releases).
 
 The releases differ in the versions of the packages that they include (e.g. ROOT version) and the Python version they target.
 
@@ -13,7 +13,7 @@ Each of the releases contains an installation package under `Assets` (look for t
 In case the available packages in the Releases do not fit your needs (e.g. you want to use a different Python version, or ROOT version), you can create a custom installation package.
 
 > [!NOTE]
-> If you are planning to build the package on a _different_ machine than the one you will be deploying to, make sure that both machines have the same Python version. 
+> If you are planning to build the package on a _different_ machine than the one you will be deploying to, make sure that both machines have the same Python version.
 
 > [!TIP]
 > You could use a virtual machine with the `RHEL8` base image on [OpenStack](https://openstack.cern.ch/) to create the installation package.
@@ -27,22 +27,23 @@ The following are the requirements for the machine where you're going to create 
 - The `python<your python version>-pip` package installed. E.g. for `python3.8`, `python38-pip` must be installed.
 - Network access to PyPI and GitHub.
 - Python >= 3.6 installed (the same version with the target machine where the GUI will be installed in).
- 
-## 1. Clone/Download the deployment source code 
+
+## 1. Clone/Download the deployment source code
 
 ```bash
 git clone https://github.com/cms-DQM/dqmgui_prod_deployment
 ```
 
-Or, you could just download it [directly from git](https://codeload.github.com/cms-DQM/dqmgui_prod_deployment/zip/refs/heads/main). 
+Or, you could just download it [directly from git](https://codeload.github.com/cms-DQM/dqmgui_prod_deployment/zip/refs/heads/main).
 
 ## 2. Modify the package or Python versions
 
-Edit the `config.sh` file that you will find in the cloned repository. 
+Edit the `config.sh` file that you will find in the cloned repository.
 
 Modify whatever versions fit your needs.
 
 Specifically for the **Python version**, make sure:
+
 - That it's a version that is already installed on your current machine, where you will be creating the installation package,
 - That it's the same version with the Python installed in the target machine and
 - It's configured in the form `X.Y` (e.g. `3.8`) in `config.sh`.
