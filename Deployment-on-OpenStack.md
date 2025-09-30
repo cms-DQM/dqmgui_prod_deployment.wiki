@@ -103,6 +103,16 @@ curl -L https://github.com/cms-DQM/dqmgui_prod_deployment/releases/download/pyth
 
 # 9. Start the deployment (`dev` flavor)
 
+> [!INFO]
+> In order for the URL shortening functionality to work, make sure you have an `.env` file in the directory where you're running the following commands from (e.g. in your home directory).
+> The `.env` file should contain the following two environment variables: `CERN_SSO_CLIENT_ID` and `CERN_SSO_CLIENT_SECRET`. Those values can be acquired by [creating an application registration.](./Creating-an-application-registration.md).
+> The `.env` file should look like this:
+>
+> ```bash
+> CERN_SSO_CLIENT_SECRET=<client id>
+> CERN_SSO_CLIENT_SECRET=<client secret>
+> ```
+
 ```bash
 cd ~
 mkdir -p dqmgui_deployment
