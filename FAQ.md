@@ -1,6 +1,4 @@
-# FAQ
-
-## Why does the installation script take so long to run? The older one was faster.
+## Why does the installation script take so long to run? The [older one](https://github.com/dmwm/deployment/blob/master/Deploy) was faster.
 
 The older installation script relied on precompiled libraries and tools being available for downloading to the target operating system, including ROOT. Since those precompiled packages are not maintained anymore, this build procedure is done by the script, which adds a considerable amount of extra time to its execution time.
 
