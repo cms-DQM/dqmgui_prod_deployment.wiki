@@ -33,7 +33,7 @@ tar -xf /tmp/dqmgui_python_3.8_deployment_HG2401b_dqmgui_10.0.0_root_v6-28-10.ta
 
 # 4. Start the installation
 
-> [!INFO]
+> [!NOTE]
 > In order for the URL shortening functionality to work, make sure you have an `.env` file in the directory where you're running the following commands from.
 > The `.env` file should contain the following two environment variables: `CERN_SSO_CLIENT_ID` and `CERN_SSO_CLIENT_SECRET`. Those values can be acquired by [creating an application registration.](./Creating-an-application-registration.md).
 > The `.env` file should look like this:
