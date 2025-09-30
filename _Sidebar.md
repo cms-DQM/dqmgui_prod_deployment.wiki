@@ -3,6 +3,7 @@
 - [Home](./Home)
 - [Introduction](./Introduction)
 - [Requirements](./Requirements)
+  - [Creating an application registration](./Creating-an-application-registration)
 - [Acquiring an installation package](./Acquiring-an-installation-package)
 - [Deployment Procedure](./Deployment-procedure)
   - [Point5](./Deployment-at-Point-5)
