@@ -39,7 +39,7 @@ tar -xf /tmp/dqmgui_python_3.8_deployment_HG2401b_dqmgui_10.0.0_root_v6-28-10.ta
 > The `.env` file should look like this:
 >
 > ```bash
-> CERN_SSO_CLIENT_SECRET=<client id>
+> CERN_SSO_CLIENT_ID=<client id>
 > CERN_SSO_CLIENT_SECRET=<client secret>
 > ```
 
