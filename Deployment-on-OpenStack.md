@@ -95,7 +95,8 @@ Download the installation package you would like to deploy from [here](https://g
 For example, for version [python_3.8_deployment_HG2402b_dqmgui_10.0.1_root_v6-28-10](https://github.com/cms-DQM/dqmgui_prod_deployment/releases/tag/python_3.8_deployment_HG2402b_dqmgui_10.0.1_root_v6-28-10):
 
 ```bash
-curl -L https://github.com/cms-DQM/dqmgui_prod_deployment/releases/download/python_3.8_deployment_HG2402b_dqmgui_10.0.1_root_v6-28-10/dqmgui_python_3.8_deployment_HG2402b_dqmgui_10.0.1_root_v6-28-10.tar.gz --output /tmp/dqmgui_installation_package.tar.gz
+cd ~
+curl -L https://github.com/cms-DQM/dqmgui_prod_deployment/releases/download/python_3.8_deployment_HG2402b_dqmgui_10.0.1_root_v6-28-10/dqmgui_python_3.8_deployment_HG2402b_dqmgui_10.0.1_root_v6-28-10.tar.gz -O
 ```
 
 > [!NOTE]
@@ -114,12 +115,11 @@ curl -L https://github.com/cms-DQM/dqmgui_prod_deployment/releases/download/pyth
 > ```
 
 ```bash
-cd ~
 mkdir -p dqmgui_deployment
-tar -xf /tmp/dqmgui_installation_package.tar.gz -C dqmgui_deployment
+tar -xf dqmgui_python_3.8_deployment_HG2402b_dqmgui_10.0.1_root_v6-28-10.tar.gz -C dqmgui_deployment
 
 # Start the deployment script, it will take some time to finish
-bash /home/dqm/dqmgui_deployment/deploy_dqmgui.sh do_preliminary_checks=0
+./dqmgui_deployment/deploy_dqmgui.sh
 
 # Start all the services
 /data/srv/current/config/dqmgui/manage -f dev start "I did read documentation"
