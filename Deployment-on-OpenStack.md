@@ -84,10 +84,9 @@ sudo chown -R dqm /dqmdata
 sudo su dqm
 ```
 
+> [!NOTE]
+> The rest of the steps of the guide should be run as user `dqm`. 
 
->>> [!NOTE]
-The rest of the steps of the guide should be run as user `dqm`. 
->>>
 
 # 8. Get an installation package
 
