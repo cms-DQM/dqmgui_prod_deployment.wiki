@@ -74,16 +74,20 @@ sudo alternatives --set python3 /usr/bin/python3.8
 adduser dqm
 sudo mkdir -p /data/srv
 sudo chown -R dqm /data/srv
+
+
+# If deploying an `online` flavor, create the following directories as well:
+sudo mkdir -p /dqmdata/dqm
+sudo chown -R dqm /dqmdata
+
+# Change to the dqm user for the rest of the guide
 sudo su dqm
 ```
 
-If deploying an `online` flavor, create the following directories as well:
 
-```bash
-# Data directory
-sudo mkdir -p /dqmdata/dqm
-sudo chown -R dqm /dqmdata
-```
+>>> [!INFO]
+The rest of the steps of the guide should be run as user `dqm`. 
+>>>
 
 # 8. Get an installation package
 
@@ -133,7 +137,13 @@ tar -xf dqmgui_python_3.8_deployment_HG2402b_dqmgui_10.0.1_root_v6-28-10.tar.gz 
 
 # 10. Open the VM's firewall ports
 
-As the `root` user, run:
+If you're still user `dqm`, change back to the `root` user:
+
+```bash
+logout
+```
+
+and run:
 
 ```bash
 firewall-cmd --list-all-zones
