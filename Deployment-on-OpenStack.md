@@ -85,7 +85,7 @@ sudo su dqm
 ```
 
 
->>> [!INFO]
+>>> [!NOTE]
 The rest of the steps of the guide should be run as user `dqm`. 
 >>>
 
